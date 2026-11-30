@@ -21,78 +21,78 @@ from rulebook import RULES
 # ── THREE-TIER RULE SETS ──────────────────────────────────────────────────────
 # 🎯 THEMATIC Momentum (SMA-100, RSI≤45) – Long-term thematic holdings
 THEMATIC_RULES = {
-    "URNM.L":  {"sma": 100, "rsi": 45},
-    "XYL":   {"sma": 100, "rsi": 45},
-    "LEU":   {"sma": 100, "rsi": 45},
-    "SMR":   {"sma": 100, "rsi": 45},
-    "STRL":  {"sma": 100, "rsi": 45},   # Sterling Infrastructure
-    "VRT":   {"sma": 100, "rsi": 45},   # Vertiv
-    "ETN":   {"sma": 100, "rsi": 45},   # Eaton
-    "EME":   {"sma": 100, "rsi": 45},   # EMCOR Group
-    "POWL":  {"sma": 100, "rsi": 45},   # Powell Industries
-    "PWR":   {"sma": 100, "rsi": 45},   # Quanta Services
-    "ECJ.F":  {"sma": 100, "rsi": 45},   # Ecolab (Frankfurt)
-    "FIX":    {"sma": 100, "rsi": 45},   # Comfort Systems USA
-    "PRY.MI": {"sma": 100, "rsi": 45},   # Prysmian (Milan)
-    "SU.PA":  {"sma": 100, "rsi": 45},   # Schneider Electric (Paris)
+    # Nuclear (Finimize Nuclear Portfolio, rebuilt 21 Oct 2026)
+    "URNM.L": {"sma": 100, "rsi": 45},   # Sprott Uranium Miners ETF – LSE
+    "LEU":    {"sma": 100, "rsi": 45},   # Centrus Energy
+    "SMR":    {"sma": 100, "rsi": 45},   # NuScale Power
+    "OKLO":   {"sma": 100, "rsi": 45},   # Oklo
+    "SOLS":   {"sma": 100, "rsi": 45},   # Solstice Advanced Materials (28% of the basket)
+    "CEG":    {"sma": 100, "rsi": 45},   # Constellation Energy
+    # Data centres / grid (Finimize Data Center Portfolio + Global Grid Upgrade)
+    "STRL":   {"sma": 100, "rsi": 45},   # Sterling Infrastructure
+    "VRT":    {"sma": 100, "rsi": 45},   # Vertiv
+    "ETN":    {"sma": 100, "rsi": 45},   # Eaton
+    "POWL":   {"sma": 100, "rsi": 45},   # Powell Industries
+    "PWR":    {"sma": 100, "rsi": 45},   # Quanta Services
+    "MYRG":   {"sma": 100, "rsi": 45},   # MYR Group
+    "HUBB":   {"sma": 100, "rsi": 45},   # Hubbell
+    "GEV":    {"sma": 100, "rsi": 45},   # GE Vernova (held as Y5C)
+    "BE":     {"sma": 100, "rsi": 45},   # Bloom Energy
+    "ENR.DE": {"sma": 100, "rsi": 45},   # Siemens Energy
+    "PRY.MI": {"sma": 100, "rsi": 45},   # Prysmian
+    "SU.PA":  {"sma": 100, "rsi": 45},   # Schneider Electric
+    "ABBN.SW":{"sma": 100, "rsi": 45},   # ABB (held as ABJ)
+    "EME":    {"sma": 100, "rsi": 45},   # EMCOR – basket member, not held
+    "FIX":    {"sma": 100, "rsi": 45},   # Comfort Systems – basket member, not held
+    # Water (new Finimize Water Stocks Basket, 24 Nov 2026)
+    "ECL":    {"sma": 100, "rsi": 45},   # Ecolab (held as ECJ)
+    "VLTO":   {"sma": 100, "rsi": 45},   # Veralto – not held
+    "IEX":    {"sma": 100, "rsi": 45},   # IDEX – not held
+    "WTS":    {"sma": 100, "rsi": 45},   # Watts Water – not held
+    "9551.T": {"sma": 100, "rsi": 45},   # Metawater – not held
+    # Old water basket, still held
+    "FLS":      {"sma": 100, "rsi": 45}, # Flowserve
+    "ARCAD.AS": {"sma": 100, "rsi": 45}, # Arcadis
+    "BMI":      {"sma": 100, "rsi": 45}, # Badger Meter
 }
 
 # 🔥 HIGH-BETA / Tactical (SMA-30, RSI≤35) – Short-term tactical trades
 HIGH_BETA_RULES = {
-    "ATLX":   {"sma": 30, "rsi": 35},
-    "BMI":    {"sma": 30, "rsi": 35},
-    "EOSE":   {"sma": 30, "rsi": 35},
-
-    "GWH":    {"sma": 30, "rsi": 35},
-    "H4N.F":  {"sma": 30, "rsi": 35},   # Solar Foods Oyj – Frankfurt exchange
-    "KD":     {"sma": 30, "rsi": 35},
-    "SANA":   {"sma": 30, "rsi": 35},
-    "TMDX":   {"sma": 30, "rsi": 35},   # TransMedics Group Inc. – US exchange
-    "NBIS":   {"sma": 30, "rsi": 35},   # Nebius – added 30 Jul 2025
-    "IDR.MC": {"sma": 30, "rsi": 35},   # Indra Sistemas – Madrid exchange
-    "9660":   {"sma": 30, "rsi": 35},   # Horizon Robotics – HKEX code 9660
-    "6324":   {"sma": 30, "rsi": 35},   # Harmonic Drive Systems – ~$2B mcap
-    # Finimize single-stock picks (market cap < $10B → High-Beta)
-    "FLXK":   {"sma": 30, "rsi": 35},   # Franklin FTSE Korea UCITS ETF – Xetra
-    "HUMN":   {"sma": 30, "rsi": 35},   # ROBO Global Humanoid Robotics ETF
-    "HROW":   {"sma": 30, "rsi": 35},   # Harrow Health – NASDAQ
-    "THEON":  {"sma": 30, "rsi": 35},   # Theon International – Athens
+    "ATLX":   {"sma": 30, "rsi": 35},   # Atlas Lithium
+    "EOSE":   {"sma": 30, "rsi": 35},   # Eos Energy
+    "H4N.F":  {"sma": 30, "rsi": 35},   # Solar Foods – Frankfurt
+    "KD":     {"sma": 30, "rsi": 35},   # Kyndryl
+    "SANA":   {"sma": 30, "rsi": 35},   # Sana Biotechnology
+    "NBIS":   {"sma": 30, "rsi": 35},   # Nebius (held as YDX; Finimize idea closed 12 Nov)
+    "IDR.MC": {"sma": 30, "rsi": 35},   # Indra Sistemas – Madrid
+    "6324":   {"sma": 30, "rsi": 35},   # Harmonic Drive Systems – the live robotics idea
+    "THEON.AS": {"sma": 30, "rsi": 35}, # Theon International
+    "IREN":   {"sma": 30, "rsi": 35},   # IREN
+    "APP":    {"sma": 30, "rsi": 35},   # AppLovin
 }
 
 # 🏢 DIVIDEND / Established (SMA-50, RSI≤40) – Core & income holdings
 ESTABLISHED_RULES = {
-    "BYDDY": {"sma": 50, "rsi": 40},
-    "AI":     {"sma": 50, "rsi": 40},
-
-    "ASML":   {"sma": 50, "rsi": 40},
-    "BNP":    {"sma": 50, "rsi": 40},
-    "CEG":    {"sma": 50, "rsi": 40},
-    "ENGI":   {"sma": 50, "rsi": 40},
-    "LSEG":   {"sma": 50, "rsi": 40},   # London Stock Exchange Group
-    "FGR":    {"sma": 50, "rsi": 40},
-    "700":    {"sma": 50, "rsi": 40},   # Tencent Holdings – SEHK 0700.HK
-    "9880":   {"sma": 50, "rsi": 40},   # UBTECH Robotics – SEHK 9880.HK
-    "BIDU":   {"sma": 50, "rsi": 40},   # Baidu Inc. – ADR
-    "NKE":    {"sma": 50, "rsi": 40},   # Nike Inc. – NYSE
-    "BABA":   {"sma": 50, "rsi": 40},   # Alibaba Group – NYSE
-    "CO6":    {"sma": 50, "rsi": 40},   # Copart Inc. – Frankfurt (CO6.F)
-    "IBE":    {"sma": 50, "rsi": 40},
-    "NEE":    {"sma": 50, "rsi": 40},
-    "NTDOY":  {"sma": 50, "rsi": 40},
-    "PGR":    {"sma": 50, "rsi": 40},
-    "RACE.MI":   {"sma": 50, "rsi": 40},
-    "AAPL":   {"sma": 50, "rsi": 40},
-    "ONON":   {"sma": 50, "rsi": 40},   # On Holding – ~$15B mcap
-    # Finimize single-stock picks (market cap ≥ $10B → Established)
-    "GOOGL":  {"sma": 50, "rsi": 40},   # Alphabet Inc. – NASDAQ
-    "G2X":    {"sma": 50, "rsi": 40},   # VanEck Gold Miners UCITS ETF – Xetra
-    "XUSE":   {"sma": 50, "rsi": 40},   # iShares MSCI World ex-USA UCITS ETF – LSE
-    "WSML":   {"sma": 50, "rsi": 40},   # iShares MSCI World Small Cap UCITS ETF – LSE
-    "VJPA":   {"sma": 50, "rsi": 40},   # Vanguard FTSE Japan UCITS ETF – LSE
-    "RYCEY":  {"sma": 50, "rsi": 40},   # Rolls-Royce Holdings – US OTC ADR
-    "7KY":    {"sma": 50, "rsi": 40},   # Robinhood Markets – Frankfurt (7KY.F)
-    "FLS":      {"sma": 50, "rsi": 40},   # Flowserve – NYSE
-    "ARCAD.AS": {"sma": 50, "rsi": 40},   # Arcadis NV – Euronext Amsterdam
+    "BNP":    {"sma": 50, "rsi": 40},   # BNP Paribas
+    "ENGI":   {"sma": 50, "rsi": 40},   # Engie
+    "NEE":    {"sma": 50, "rsi": 40},   # NextEra Energy
+    "FGR":    {"sma": 50, "rsi": 40},   # Eiffage
+    "NKE":    {"sma": 50, "rsi": 40},   # Nike
+    "NTDOY":  {"sma": 50, "rsi": 40},   # Nintendo
+    "ONON":   {"sma": 50, "rsi": 40},   # On Holding
+    "BYDDY":  {"sma": 50, "rsi": 40},   # BYD
+    "CPRT":   {"sma": 50, "rsi": 40},   # Copart (held as CO6)
+    "HOOD":   {"sma": 50, "rsi": 40},   # Robinhood (held as 7KY)
+    "MSFT":   {"sma": 50, "rsi": 40},   # Microsoft
+    "NVDA":   {"sma": 50, "rsi": 40},   # Nvidia
+    "BABA":   {"sma": 50, "rsi": 40},   # Alibaba
+    "BIDU":   {"sma": 50, "rsi": 40},   # Baidu
+    "700":    {"sma": 50, "rsi": 40},   # Tencent
+    "1810":   {"sma": 50, "rsi": 40},   # Xiaomi
+    "G2X":    {"sma": 50, "rsi": 40},   # VanEck Gold Miners UCITS (held as GDX)
+    "ZPDT.DE":{"sma": 50, "rsi": 40},   # SPDR US Technology – sector sleeve
+    "ZPDE.DE":{"sma": 50, "rsi": 40},   # SPDR US Energy – sector sleeve
+    "ZPDH.DE":{"sma": 50, "rsi": 40},   # SPDR US Health Care – sector sleeve
 }
 
 # ── FINIMIZE THEMATIC BASKETS ───────────────────────────────────────────────
@@ -101,109 +101,105 @@ ESTABLISHED_RULES = {
 # new (basket-only) tickers use SMA-100 / RSI≤45.
 
 NUCLEAR_BASKET = {
-    "URNM.L": {"sma": 100, "rsi": 45},   # Sprott Uranium Miners ETF – LSE
-    "SMR":    {"sma": 100, "rsi": 45},    # NuScale Power
-    "OKLO":   {"sma": 100, "rsi": 45},    # Oklo Inc.
-    "LEU":    {"sma": 100, "rsi": 45},    # Centrus Energy
-    "UU":     {"sma": 100, "rsi": 45},    # United Utilities – LSE
-}
-
-UTILITIES_BASKET = {
-    "CEG":  {"sma": 100, "rsi": 45},      # Constellation Energy
-    "NEE":  {"sma": 100, "rsi": 45},      # NextEra Energy
+    "URNM.L": {"sma": 100, "rsi": 45},   # 45% of the basket
+    "SOLS":   {"sma": 100, "rsi": 45},   # 28% – Solstice Advanced Materials
+    "CEG":    {"sma": 100, "rsi": 45},   # 10%
+    "LEU":    {"sma": 100, "rsi": 45},   # 8%
+    "SMR":    {"sma": 100, "rsi": 45},   # 3%
+    "OKLO":   {"sma": 100, "rsi": 45},   # 3%
 }
 
 DATA_CENTER_BASKET = {
-    "PWR":   {"sma": 100, "rsi": 45},     # Quanta Services
-    "EME":   {"sma": 100, "rsi": 45},     # EMCOR Group
-    "ETN":   {"sma": 100, "rsi": 45},     # Eaton
-    "POWL":  {"sma": 100, "rsi": 45},     # Powell Industries
-    "STRL":  {"sma": 100, "rsi": 45},     # Sterling Infrastructure
-    "VRT":   {"sma": 100, "rsi": 45},     # Vertiv Holdings
-    "ECJ.F":  {"sma": 100, "rsi": 45},     # Ecolab (Frankfurt)
-    "FIX":    {"sma": 100, "rsi": 45},     # Comfort Systems USA
-    "PRY.MI": {"sma": 100, "rsi": 45},     # Prysmian (Milan)
-    "SU.PA":  {"sma": 100, "rsi": 45},     # Schneider Electric (Paris)
-}
-
-CHINA_AI_BASKET = {
-    "9698":  {"sma": 100, "rsi": 45},     # GDS Holdings – HKEX
-    "700":   {"sma": 100, "rsi": 45},     # Tencent Holdings – HKEX
-    "BABA":  {"sma": 100, "rsi": 45},     # Alibaba Group – NYSE
-    "BIDU":  {"sma": 100, "rsi": 45},     # Baidu Inc. – NASDAQ
-    "3690":  {"sma": 100, "rsi": 45},     # Meituan – HKEX
-    "1810":  {"sma": 100, "rsi": 45},     # Xiaomi Corp – HKEX
-    "XPEV":  {"sma": 100, "rsi": 45},     # Xpeng Inc. – NYSE
-    "LI":    {"sma": 100, "rsi": 45},     # Li Auto Inc. – NASDAQ
-    "9880":  {"sma": 100, "rsi": 45},     # UBTECH Robotics – HKEX
-    "9660":  {"sma": 100, "rsi": 45},     # Horizon Robotics – HKEX
-}
-
-NEBIUS_BASKET = {
-    "NBIS":  {"sma": 100, "rsi": 45},     # Nebius Group – NASDAQ
+    "PWR":   {"sma": 100, "rsi": 45},
+    "EME":   {"sma": 100, "rsi": 45},
+    "ETN":   {"sma": 100, "rsi": 45},
+    "POWL":  {"sma": 100, "rsi": 45},
+    "STRL":  {"sma": 100, "rsi": 45},
+    "VRT":   {"sma": 100, "rsi": 45},
+    "ECL":   {"sma": 100, "rsi": 45},
+    "FIX":   {"sma": 100, "rsi": 45},
+    "PRY.MI":{"sma": 100, "rsi": 45},
+    "SU.PA": {"sma": 100, "rsi": 45},
 }
 
 GRID_MODERNIZATION_BASKET = {
-    "PRY.MI":  {"sma": 100, "rsi": 45},   # Prysmian – Milan
-    "NKT.CO":  {"sma": 100, "rsi": 45},   # NKT – Copenhagen
-    "MYRG":    {"sma": 100, "rsi": 45},   # MYR Group – NASDAQ
-    "ENR.DE":  {"sma": 100, "rsi": 45},   # Siemens Energy – Xetra
-    "SU.PA":   {"sma": 100, "rsi": 45},   # Schneider Electric – Paris
-    "HUBB":    {"sma": 100, "rsi": 45},   # Hubbell – NYSE
-    "GEV":     {"sma": 100, "rsi": 45},   # GE Vernova – NYSE
-    "BE":      {"sma": 100, "rsi": 45},   # Bloom Energy – NYSE
-    "ABBN.SW": {"sma": 100, "rsi": 45},   # ABB – SIX Swiss Exchange
+    "PRY.MI":  {"sma": 100, "rsi": 45},
+    "NKT.CO":  {"sma": 100, "rsi": 45},
+    "MYRG":    {"sma": 100, "rsi": 45},
+    "ENR.DE":  {"sma": 100, "rsi": 45},
+    "SU.PA":   {"sma": 100, "rsi": 45},
+    "HUBB":    {"sma": 100, "rsi": 45},
+    "GEV":     {"sma": 100, "rsi": 45},
+    "BE":      {"sma": 100, "rsi": 45},
+    "ABBN.SW": {"sma": 100, "rsi": 45},
+}
+
+# Opened 24 Nov 2026, replacing the Water In Tech basket
+WATER_BASKET = {
+    "ECL":    {"sma": 100, "rsi": 45},   # Ecolab
+    "VLTO":   {"sma": 100, "rsi": 45},   # Veralto
+    "IEX":    {"sma": 100, "rsi": 45},   # IDEX
+    "WTS":    {"sma": 100, "rsi": 45},   # Watts Water
+    "9551.T": {"sma": 100, "rsi": 45},   # Metawater
+}
+
+# Theodora Lee Joseph's Cybersecurity Portfolio – open, ~44% ahead of the S&P 500
+CYBERSECURITY_BASKET = {
+    "PANW": {"sma": 100, "rsi": 45},   # Palo Alto Networks
+    "CRWD": {"sma": 100, "rsi": 45},   # CrowdStrike
+    "ZS":   {"sma": 100, "rsi": 45},   # Zscaler
+    "FTNT": {"sma": 100, "rsi": 45},   # Fortinet
+    "S":    {"sma": 100, "rsi": 45},   # SentinelOne
+    "OKTA": {"sma": 100, "rsi": 45},   # Okta
+    "CHKP": {"sma": 100, "rsi": 45},   # Check Point
+    "QLYS": {"sma": 100, "rsi": 45},   # Qualys
+    "TENB": {"sma": 100, "rsi": 45},   # Tenable
+}
+
+# China AI Bottlenecks – replaced the closed China AI Portfolio on 25 Aug 2026
+CHINA_AI_BASKET = {
+    "700":    {"sma": 100, "rsi": 45},   # Tencent
+    "LNVGF":  {"sma": 100, "rsi": 45},   # Lenovo
+    "KSTR":   {"sma": 100, "rsi": 45},   # KraneShares China Tech & Semiconductor
 }
 
 ALL_BASKETS = {
-    "Nuclear Portfolio 2.0":   NUCLEAR_BASKET,
-    "Utilities Portfolio":     UTILITIES_BASKET,
+    "Nuclear Portfolio":       NUCLEAR_BASKET,
     "Data Center Portfolio":   DATA_CENTER_BASKET,
-    "China AI Portfolio":      CHINA_AI_BASKET,
-    "Nebius":                  NEBIUS_BASKET,
-    "Grid Modernization":      GRID_MODERNIZATION_BASKET,
+    "Global Grid Upgrade":     GRID_MODERNIZATION_BASKET,
+    "Water Stocks Basket":     WATER_BASKET,
+    "Cybersecurity Portfolio": CYBERSECURITY_BASKET,
+    "China AI Bottlenecks":    CHINA_AI_BASKET,
 }
 
 # Map display tickers to Yahoo symbols
 ALIAS = {
-    "BNP":  "BNP.PA",    # BNP Paribas – Euronext Paris
-    "ENGI": "ENGI.PA",   # Engie – Euronext Paris
-    "H4N.F": "H4N.F",    # Solar Foods Oyj – Frankfurt exchange
-    "IBE":  "IBE.MC",    # Iberdrola – Bolsa Madrid
-    "IDR.MC": "IDR.MC",  # Indra Sistemas – Bolsa Madrid
-    "LSEG": "LSEG.L",    # London Stock Exchange Group – LSE (GBp)
-    "700":  "0700.HK",   # Tencent Holdings – Hong Kong
-    "9880": "9880.HK",   # UBTECH Robotics – Hong Kong
-    "CO6":  "CO6.F",     # Copart Inc. – Frankfurt (FWB)
-    "6324": "6324.T",    # Harmonic Drive Systems – Tokyo
-    "FGR":  "FGR.PA",    # Eiffage S.A. – Euronext Paris
-    "AI":   "AI.PA",     # Air Liquide – Euronext Paris
-    "9660": "9660.HK",   # Horizon Robotics – Hong Kong (Yahoo symbol)
-    "ALFA.ST": "ALFA.ST", # Alfa Laval – Stockholm
-    "FLXK":  "FLXK.L",   # Franklin FTSE Korea UCITS ETF – London
-    "ARCAD.AS": "ARCAD.AS", # Arcadis NV – Euronext Amsterdam
-    "UU":   "UU.L",      # United Utilities – London
-    "VIE":  "VIE.PA",    # Veolia Environnement – Euronext Paris
-    "9698": "9698.HK",   # GDS Holdings – Hong Kong
-    "3690": "3690.HK",   # Meituan – Hong Kong
-    "1810": "1810.HK",   # Xiaomi Corp – Hong Kong
-
-    "7KY":  "7KY.F",     # Robinhood Markets – Frankfurt
-    "FLXK": "FLXK.DE",   # Franklin FTSE Korea UCITS ETF – Xetra
-    "THEON": "THEON.AS",  # Theon International – Euronext Amsterdam
-    "G2X":  "G2X.DE",    # VanEck Gold Miners UCITS ETF – Xetra
-    "XUSE": "XUSE.L",   # iShares MSCI World ex-USA UCITS ETF – LSE (GBp)
-    "WSML": "WSML.L",   # iShares MSCI World Small Cap UCITS ETF – LSE (GBp)
-    "VJPA": "VJPA.L",   # Vanguard FTSE Japan UCITS ETF – LSE (GBp)
-    "ASML": "ASML",      # ASML Holding
-    "NTDOY": "NTDOY",    # Nintendo
-    "PGR":  "PGR",       # Progressive Corporation
+    "BNP":  "BNP.PA",       # BNP Paribas – Euronext Paris
+    "ENGI": "ENGI.PA",      # Engie – Euronext Paris
+    "FGR":  "FGR.PA",       # Eiffage – Euronext Paris
+    "H4N.F": "H4N.F",       # Solar Foods – Frankfurt
+    "IDR.MC": "IDR.MC",     # Indra Sistemas – Madrid
+    "700":  "0700.HK",      # Tencent – Hong Kong
+    "1810": "1810.HK",      # Xiaomi – Hong Kong
+    "6324": "6324.T",       # Harmonic Drive Systems – Tokyo
+    "9551.T": "9551.T",     # Metawater – Tokyo
+    "CPRT": "CPRT",         # Copart – NASDAQ (held in Frankfurt as CO6)
+    "HOOD": "HOOD",         # Robinhood – NASDAQ (held in Frankfurt as 7KY)
+    "THEON.AS": "THEON.AS", # Theon International – Euronext Amsterdam
+    "ARCAD.AS": "ARCAD.AS", # Arcadis – Euronext Amsterdam
+    "G2X":  "G2X.DE",       # VanEck Gold Miners UCITS – Xetra
+    "ZPDT.DE": "ZPDT.DE",   # SPDR US Technology – Xetra
+    "ZPDE.DE": "ZPDE.DE",   # SPDR US Energy – Xetra
+    "ZPDH.DE": "ZPDH.DE",   # SPDR US Health Care – Xetra
+    "URNM.L": "URNM.L",     # Sprott Uranium Miners – LSE
+    "NTDOY": "NTDOY",       # Nintendo – ADR
+    "LNVGF": "LNVGF",       # Lenovo – OTC
 }
 
 # ETFs / trusts with no earnings → auto-pass valuation
-ETF_SET = {"G2X", "XUSE", "WSML", "VJPA"}
+ETF_SET = {"G2X", "URNM.L", "ZPDT.DE", "ZPDE.DE", "ZPDH.DE", "KSTR"}
 # Established stocks that should bypass valuation filter
-ESTABLISHED_BYPASS_VAL = {"AAPL", "LSEG"}
+ESTABLISHED_BYPASS_VAL = {"MSFT"}
 
 # Ticker categorization sets
 HIGH_BETA = set(HIGH_BETA_RULES.keys())
