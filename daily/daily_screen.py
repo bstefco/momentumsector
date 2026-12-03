@@ -90,9 +90,9 @@ ESTABLISHED_RULES = {
     "700":    {"sma": 50, "rsi": 40},   # Tencent
     "1810":   {"sma": 50, "rsi": 40},   # Xiaomi
     "G2X":    {"sma": 50, "rsi": 40},   # VanEck Gold Miners UCITS (held as GDX)
-    "ZPDT.DE":{"sma": 50, "rsi": 40},   # SPDR US Technology – sector sleeve
     "ZPDE.DE":{"sma": 50, "rsi": 40},   # SPDR US Energy – sector sleeve
     "ZPDH.DE":{"sma": 50, "rsi": 40},   # SPDR US Health Care – sector sleeve
+    "ZPDS.DE":{"sma": 50, "rsi": 40},   # SPDR US Consumer Staples – sector sleeve (Dec 2026, replaced tech)
 }
 
 # ── FINIMIZE THEMATIC BASKETS ───────────────────────────────────────────────
@@ -188,16 +188,16 @@ ALIAS = {
     "THEON.AS": "THEON.AS", # Theon International – Euronext Amsterdam
     "ARCAD.AS": "ARCAD.AS", # Arcadis – Euronext Amsterdam
     "G2X":  "G2X.DE",       # VanEck Gold Miners UCITS – Xetra
-    "ZPDT.DE": "ZPDT.DE",   # SPDR US Technology – Xetra
     "ZPDE.DE": "ZPDE.DE",   # SPDR US Energy – Xetra
     "ZPDH.DE": "ZPDH.DE",   # SPDR US Health Care – Xetra
+    "ZPDS.DE": "ZPDS.DE",   # SPDR US Consumer Staples – Xetra
     "URNM.L": "URNM.L",     # Sprott Uranium Miners – LSE
     "NTDOY": "NTDOY",       # Nintendo – ADR
     "LNVGF": "LNVGF",       # Lenovo – OTC
 }
 
 # ETFs / trusts with no earnings → auto-pass valuation
-ETF_SET = {"G2X", "URNM.L", "ZPDT.DE", "ZPDE.DE", "ZPDH.DE", "KSTR"}
+ETF_SET = {"G2X", "URNM.L", "ZPDE.DE", "ZPDH.DE", "ZPDS.DE", "KSTR"}
 # Established stocks that should bypass valuation filter
 ESTABLISHED_BYPASS_VAL = {"MSFT"}
 
