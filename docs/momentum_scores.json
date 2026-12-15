@@ -1,137 +1,137 @@
 [
   {
     "Ticker":"CDIS.L",
-    "MomentumScore":-0.0802708581,
-    "Return12m":-0.1415214608
+    "MomentumScore":-0.0315004125,
+    "Return12m":-0.1180213164
   },
   {
     "Ticker":"EXH1.DE",
-    "MomentumScore":0.2423256814,
-    "Return12m":0.4829362577
+    "MomentumScore":0.1751905678,
+    "Return12m":0.4267324709
   },
   {
     "Ticker":"EXV1.DE",
-    "MomentumScore":0.1184614757,
-    "Return12m":0.3125040902
+    "MomentumScore":0.1287959011,
+    "Return12m":0.2730485715
   },
   {
     "Ticker":"EXV2.DE",
-    "MomentumScore":-0.0368642304,
-    "Return12m":0.1042871663
+    "MomentumScore":-0.0112140998,
+    "Return12m":0.1524752036
   },
   {
     "Ticker":"EXV3.DE",
-    "MomentumScore":0.1320918376,
-    "Return12m":0.2020570605
+    "MomentumScore":0.0937975279,
+    "Return12m":0.1957528442
   },
   {
     "Ticker":"EXV4.DE",
-    "MomentumScore":0.0149253909,
-    "Return12m":0.0705712142
+    "MomentumScore":0.1444986298,
+    "Return12m":0.1482299953
   },
   {
     "Ticker":"EXV5.DE",
-    "MomentumScore":-0.1056162944,
-    "Return12m":-0.1591129012
+    "MomentumScore":-0.0821574243,
+    "Return12m":-0.1807585719
   },
   {
     "Ticker":"EXV6.DE",
-    "MomentumScore":0.1022121226,
-    "Return12m":0.4275182139
+    "MomentumScore":0.009480941,
+    "Return12m":0.2309304593
   },
   {
     "Ticker":"EXV7.DE",
-    "MomentumScore":0.126854553,
-    "Return12m":0.2026071813
+    "MomentumScore":0.2115538015,
+    "Return12m":0.2989536977
   },
   {
     "Ticker":"EXV8.DE",
-    "MomentumScore":-0.0897247069,
-    "Return12m":-0.0304869376
+    "MomentumScore":0.039601591,
+    "Return12m":0.0316918556
   },
   {
     "Ticker":"EXV9.DE",
-    "MomentumScore":0.0093575429,
-    "Return12m":0.0293280594
+    "MomentumScore":0.1407293257,
+    "Return12m":0.1618847501
   },
   {
     "Ticker":"JPJP.L",
-    "MomentumScore":0.0947882765,
-    "Return12m":0.2059606998
+    "MomentumScore":0.0502990313,
+    "Return12m":0.1497671203
   },
   {
     "Ticker":"KWEB",
-    "MomentumScore":-0.2278361802,
-    "Return12m":-0.3391810252
+    "MomentumScore":-0.2019901431,
+    "Return12m":-0.3528340632
   },
   {
     "Ticker":"SUAG.L",
-    "MomentumScore":-0.0053440806,
-    "Return12m":-0.0286943312
+    "MomentumScore":-0.0008239683,
+    "Return12m":-0.0071002118
   },
   {
     "Ticker":"XCTE.L",
-    "MomentumScore":-0.184742163,
-    "Return12m":-0.1892288184
+    "MomentumScore":-0.1947057499,
+    "Return12m":-0.2204966555
   },
   {
     "Ticker":"XLB",
-    "MomentumScore":0.0167107544,
-    "Return12m":0.1867537611
+    "MomentumScore":0.0789971921,
+    "Return12m":0.2060296634
   },
   {
     "Ticker":"XLC",
-    "MomentumScore":-0.0278559149,
-    "Return12m":-0.0108247193
+    "MomentumScore":-0.049054257,
+    "Return12m":-0.0605661853
   },
   {
     "Ticker":"XLE",
-    "MomentumScore":0.2950876233,
-    "Return12m":0.5913579009
+    "MomentumScore":0.1934785481,
+    "Return12m":0.4549679847
   },
   {
     "Ticker":"XLF",
-    "MomentumScore":0.02296278,
-    "Return12m":0.0528465646
+    "MomentumScore":0.1118497806,
+    "Return12m":0.1103822907
   },
   {
     "Ticker":"XLI",
-    "MomentumScore":-0.0148273123,
-    "Return12m":0.1028033551
+    "MomentumScore":0.016734265,
+    "Return12m":0.1043430251
   },
   {
     "Ticker":"XLK",
-    "MomentumScore":0.1773021841,
-    "Return12m":0.2972772606
+    "MomentumScore":0.0582829462,
+    "Return12m":0.1674857763
   },
   {
     "Ticker":"XLP",
-    "MomentumScore":0.051132314,
-    "Return12m":0.1643635505
+    "MomentumScore":0.1284791801,
+    "Return12m":0.2093345308
   },
   {
     "Ticker":"XLRE",
-    "MomentumScore":-0.0157315452,
-    "Return12m":0.0494481796
+    "MomentumScore":0.0561934989,
+    "Return12m":0.1206519002
   },
   {
     "Ticker":"XLU",
-    "MomentumScore":-0.0383583051,
-    "Return12m":-0.0341044437
+    "MomentumScore":0.0208332845,
+    "Return12m":0.0460988294
   },
   {
     "Ticker":"XLV",
-    "MomentumScore":0.143377539,
-    "Return12m":0.214245082
+    "MomentumScore":0.2179236095,
+    "Return12m":0.2528106686
   },
   {
     "Ticker":"XLY",
-    "MomentumScore":-0.0565916328,
-    "Return12m":-0.0673233671
+    "MomentumScore":0.0417121105,
+    "Return12m":0.0103160559
   },
   {
     "Ticker":"SUAG.L",
-    "MomentumScore":-0.0053440806,
-    "Return12m":-0.0286943312
+    "MomentumScore":-0.0008239127,
+    "Return12m":-0.0071001006
   }
 ]
