@@ -1,280 +1,298 @@
 {
-  "run_date": "2026-11-14",
+  "run_date": "2026-12-15",
   "bond_ticker": "SUAG.L",
-  "bond_return": "-2.87",
+  "bond_return": "-0.71",
   "target_eur": "1,650",
-  "next_rebalance_date": "2026-12-14",
+  "next_rebalance_date": "2027-01-14",
   "winners": [
     {
       "rank": 1,
-      "ticker": "XLE",
+      "ticker": "XLV",
       "country": "US",
-      "segment": "Energy",
-      "momentum": "29.5"
+      "segment": "Health Care",
+      "momentum": "21.8"
     },
     {
       "rank": 2,
-      "ticker": "EXH1.DE",
+      "ticker": "EXV7.DE",
       "country": "EU",
-      "segment": "Oil & Gas",
-      "momentum": "24.2"
+      "segment": "Industrials",
+      "momentum": "21.2"
     },
     {
       "rank": 3,
-      "ticker": "XLK",
+      "ticker": "XLE",
       "country": "US",
-      "segment": "Technology",
-      "momentum": "17.7"
+      "segment": "Energy",
+      "momentum": "19.3"
     }
   ],
   "allEtfs": [
     {
       "rank": 1,
-      "ticker": "XLE",
-      "country": "US",
-      "segment": "Energy",
-      "ret12": "59.1",
-      "momentum": "29.5"
-    },
-    {
-      "rank": 2,
-      "ticker": "EXH1.DE",
-      "country": "EU",
-      "segment": "Oil & Gas",
-      "ret12": "48.3",
-      "momentum": "24.2"
-    },
-    {
-      "rank": 3,
-      "ticker": "XLK",
-      "country": "US",
-      "segment": "Technology",
-      "ret12": "29.7",
-      "momentum": "17.7"
-    },
-    {
-      "rank": 4,
       "ticker": "XLV",
       "country": "US",
       "segment": "Health Care",
-      "ret12": "21.4",
-      "momentum": "14.3"
+      "ret12": "25.3",
+      "momentum": "21.8"
     },
     {
-      "rank": 5,
-      "ticker": "EXV3.DE",
-      "country": "EU",
-      "segment": "Technology",
-      "ret12": "20.2",
-      "momentum": "13.2"
-    },
-    {
-      "rank": 6,
+      "rank": 2,
       "ticker": "EXV7.DE",
       "country": "EU",
       "segment": "Industrials",
-      "ret12": "20.3",
-      "momentum": "12.7"
+      "ret12": "29.9",
+      "momentum": "21.2"
+    },
+    {
+      "rank": 3,
+      "ticker": "XLE",
+      "country": "US",
+      "segment": "Energy",
+      "ret12": "45.5",
+      "momentum": "19.3"
+    },
+    {
+      "rank": 4,
+      "ticker": "EXH1.DE",
+      "country": "EU",
+      "segment": "Oil & Gas",
+      "ret12": "42.7",
+      "momentum": "17.5"
+    },
+    {
+      "rank": 5,
+      "ticker": "EXV4.DE",
+      "country": "EU",
+      "segment": "Health Care",
+      "ret12": "14.8",
+      "momentum": "14.4"
+    },
+    {
+      "rank": 6,
+      "ticker": "EXV9.DE",
+      "country": "EU",
+      "segment": "Real Estate",
+      "ret12": "16.2",
+      "momentum": "14.1"
     },
     {
       "rank": 7,
       "ticker": "EXV1.DE",
       "country": "EU",
       "segment": "Banks",
-      "ret12": "31.3",
-      "momentum": "11.8"
+      "ret12": "27.3",
+      "momentum": "12.9"
     },
     {
       "rank": 8,
-      "ticker": "EXV6.DE",
-      "country": "EU",
-      "segment": "Consumer Staples",
-      "ret12": "42.8",
-      "momentum": "10.2"
-    },
-    {
-      "rank": 9,
-      "ticker": "JPJP.L",
-      "country": "JP",
-      "segment": "Broad Market",
-      "ret12": "20.6",
-      "momentum": "9.5"
-    },
-    {
-      "rank": 10,
       "ticker": "XLP",
       "country": "US",
       "segment": "Cons. Staples",
-      "ret12": "16.4",
-      "momentum": "5.1"
+      "ret12": "20.9",
+      "momentum": "12.8"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "ticker": "XLF",
       "country": "US",
       "segment": "Financials",
-      "ret12": "5.3",
-      "momentum": "2.3"
+      "ret12": "11.0",
+      "momentum": "11.2"
     },
     {
-      "rank": 12,
+      "rank": 10,
+      "ticker": "EXV3.DE",
+      "country": "EU",
+      "segment": "Technology",
+      "ret12": "19.6",
+      "momentum": "9.4"
+    },
+    {
+      "rank": 11,
       "ticker": "XLB",
       "country": "US",
       "segment": "Materials",
-      "ret12": "18.7",
-      "momentum": "1.7"
+      "ret12": "20.6",
+      "momentum": "7.9"
+    },
+    {
+      "rank": 12,
+      "ticker": "XLK",
+      "country": "US",
+      "segment": "Technology",
+      "ret12": "16.7",
+      "momentum": "5.8"
     },
     {
       "rank": 13,
-      "ticker": "EXV4.DE",
-      "country": "EU",
-      "segment": "Health Care",
-      "ret12": "7.1",
-      "momentum": "1.5"
-    },
-    {
-      "rank": 14,
-      "ticker": "EXV9.DE",
-      "country": "EU",
-      "segment": "Real Estate",
-      "ret12": "2.9",
-      "momentum": "0.9"
-    },
-    {
-      "rank": 15,
-      "ticker": "XLI",
-      "country": "US",
-      "segment": "Industrials",
-      "ret12": "10.3",
-      "momentum": "-1.5"
-    },
-    {
-      "rank": 16,
       "ticker": "XLRE",
       "country": "US",
       "segment": "Real Estate",
-      "ret12": "4.9",
-      "momentum": "-1.6"
+      "ret12": "12.1",
+      "momentum": "5.6"
     },
     {
-      "rank": 17,
-      "ticker": "XLC",
-      "country": "US",
-      "segment": "Communication",
-      "ret12": "-1.1",
-      "momentum": "-2.8"
+      "rank": 14,
+      "ticker": "JPJP.L",
+      "country": "JP",
+      "segment": "Broad Market",
+      "ret12": "15.0",
+      "momentum": "5.0"
     },
     {
-      "rank": 18,
-      "ticker": "EXV2.DE",
-      "country": "EU",
-      "segment": "Communication Services",
-      "ret12": "10.4",
-      "momentum": "-3.7"
-    },
-    {
-      "rank": 19,
-      "ticker": "XLU",
-      "country": "US",
-      "segment": "Utilities",
-      "ret12": "-3.4",
-      "momentum": "-3.8"
-    },
-    {
-      "rank": 20,
+      "rank": 15,
       "ticker": "XLY",
       "country": "US",
       "segment": "Cons. Discretionary",
-      "ret12": "-6.7",
-      "momentum": "-5.7"
+      "ret12": "1.0",
+      "momentum": "4.2"
+    },
+    {
+      "rank": 16,
+      "ticker": "EXV8.DE",
+      "country": "EU",
+      "segment": "Materials",
+      "ret12": "3.2",
+      "momentum": "4.0"
+    },
+    {
+      "rank": 17,
+      "ticker": "XLU",
+      "country": "US",
+      "segment": "Utilities",
+      "ret12": "4.6",
+      "momentum": "2.1"
+    },
+    {
+      "rank": 18,
+      "ticker": "XLI",
+      "country": "US",
+      "segment": "Industrials",
+      "ret12": "10.4",
+      "momentum": "1.7"
+    },
+    {
+      "rank": 19,
+      "ticker": "EXV6.DE",
+      "country": "EU",
+      "segment": "Consumer Staples",
+      "ret12": "23.1",
+      "momentum": "0.9"
+    },
+    {
+      "rank": 20,
+      "ticker": "EXV2.DE",
+      "country": "EU",
+      "segment": "Communication Services",
+      "ret12": "15.2",
+      "momentum": "-1.1"
     },
     {
       "rank": 21,
       "ticker": "CDIS.L",
       "country": "EU",
       "segment": "Consumer Discretionary",
-      "ret12": "-14.2",
-      "momentum": "-8.0"
+      "ret12": "-11.8",
+      "momentum": "-3.2"
     },
     {
       "rank": 22,
-      "ticker": "EXV8.DE",
-      "country": "EU",
-      "segment": "Materials",
-      "ret12": "-3.0",
-      "momentum": "-9.0"
+      "ticker": "XLC",
+      "country": "US",
+      "segment": "Communication",
+      "ret12": "-6.1",
+      "momentum": "-4.9"
     },
     {
       "rank": 23,
       "ticker": "EXV5.DE",
       "country": "EU",
       "segment": "Utilities",
-      "ret12": "-15.9",
-      "momentum": "-10.6"
+      "ret12": "-18.1",
+      "momentum": "-8.2"
     },
     {
       "rank": 24,
       "ticker": "XCTE.L",
       "country": "CN",
       "segment": "Technology",
-      "ret12": "-18.9",
-      "momentum": "-18.5"
+      "ret12": "-22.0",
+      "momentum": "-19.5"
     },
     {
       "rank": 25,
       "ticker": "KWEB",
       "country": "CN",
       "segment": "Internet",
-      "ret12": "-33.9",
-      "momentum": "-22.8"
+      "ret12": "-35.3",
+      "momentum": "-20.2"
     }
   ],
   "historical_changes": {
-    "current_month": "2026-11",
-    "previous_month": "2026-10",
+    "current_month": "2026-12",
+    "previous_month": "2026-11",
     "changes": [
       {
         "type": "new",
-        "ticker": "EXV3.DE",
-        "rank": 5,
-        "momentum": "13.2%",
-        "description": "\ud83c\udd95 New entry at rank #5"
+        "ticker": "EXV7.DE",
+        "rank": 2,
+        "momentum": "21.2%",
+        "description": "\ud83c\udd95 New entry at rank #2"
       },
       {
         "type": "new",
-        "ticker": "XLV",
-        "rank": 4,
-        "momentum": "14.3%",
-        "description": "\ud83c\udd95 New entry at rank #4"
+        "ticker": "EXV4.DE",
+        "rank": 5,
+        "momentum": "14.4%",
+        "description": "\ud83c\udd95 New entry at rank #5"
       },
       {
         "type": "exit",
-        "ticker": "EXV6.DE",
-        "previous_rank": 5,
-        "previous_momentum": "20.0%",
-        "description": "\u274c Exited from rank #5"
-      },
-      {
-        "type": "exit",
-        "ticker": "EXV1.DE",
+        "ticker": "XLK",
         "previous_rank": 3,
-        "previous_momentum": "23.3%",
+        "previous_momentum": "17.7%",
         "description": "\u274c Exited from rank #3"
       },
       {
+        "type": "exit",
+        "ticker": "EXV3.DE",
+        "previous_rank": 5,
+        "previous_momentum": "13.2%",
+        "description": "\u274c Exited from rank #5"
+      },
+      {
         "type": "change",
-        "ticker": "XLK",
-        "current_rank": 3,
+        "ticker": "XLV",
+        "current_rank": 1,
         "previous_rank": 4,
-        "rank_change": 1,
-        "momentum_change": "-3.2%",
-        "description": "\u2197\ufe0f Rank 4 \u2192 3 (-3.2%)"
+        "rank_change": 3,
+        "momentum_change": "+7.5%",
+        "description": "\u2197\ufe0f Rank 4 \u2192 1 (+7.5%)"
+      },
+      {
+        "type": "change",
+        "ticker": "EXH1.DE",
+        "current_rank": 4,
+        "previous_rank": 2,
+        "rank_change": -2,
+        "momentum_change": "-6.7%",
+        "description": "\u2198\ufe0f Rank 2 \u2192 4 (-6.7%)"
+      },
+      {
+        "type": "change",
+        "ticker": "XLE",
+        "current_rank": 3,
+        "previous_rank": 1,
+        "rank_change": -2,
+        "momentum_change": "-10.2%",
+        "description": "\u2198\ufe0f Rank 1 \u2192 3 (-10.2%)"
       }
     ],
     "summary": {
       "new_entries": 2,
       "exits": 2,
-      "rank_changes": 1
+      "rank_changes": 3
     }
   }
 }
